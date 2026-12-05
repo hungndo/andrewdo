@@ -1,0 +1,10 @@
+title: Andrew Do
+description: Notes and writing by Andrew Do.
+author: Andrew Do
+baseurl: "/andrewdo"
+url: "https://hungndo.github.io"
+theme: minima
+permalink: /:year/:month/:day/:title/
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag

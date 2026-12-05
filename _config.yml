@@ -1,8 +1,8 @@
 title: Andrew Do
 description: Notes and writing by Andrew Do.
 author: Andrew Do
-baseurl: "/andrewdo"
-url: "https://hungndo.github.io"
+baseurl: ""
+url: "https://andrewdoblog.com"
 theme: minima
 permalink: /:year/:month/:day/:title/
 plugins:

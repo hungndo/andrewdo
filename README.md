@@ -1,6 +1,6 @@
 # andrewdo
 
-My blog, hosted on GitHub Pages: https://hungndo.github.io/andrewdo/
+My blog, hosted on GitHub Pages: https://andrewdoblog.com
 
 ## Writing a post
 
@@ -25,4 +25,4 @@ bundle install
 bundle exec jekyll serve
 ```
 
-Then open http://localhost:4000/andrewdo/
+Then open http://localhost:4000/
